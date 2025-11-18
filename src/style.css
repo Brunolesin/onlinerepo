@@ -17,3 +17,24 @@ a:hover {
 a:active {
   color: #e71946;
 }
+nav{
+background-color: #50ebbc;
+width: 100%;
+padding: 20px;
+color: rgb(255, 255, 255);
+}
+footer{
+background-color: #1631ca;
+width: 100%;
+padding: 20px;
+color: rgb(255, 255, 255);
+}
+body{
+background-color: #555764;
+width: 100%;
+padding: 20px;
+color: rgb(255, 255, 255);
+}
+nav a{
+  padding-right: 100px;
+}
